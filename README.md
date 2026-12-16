@@ -53,3 +53,5 @@ npm run start
 ```
 
 The tests cover validation and role helpers. Database isolation and end-to-end flows require a configured Supabase project. The shadcn/ui registry was unavailable during setup; the current interface uses Tailwind components and shadcn/ui remains to be initialized.
+
+For Vercel deployment, configure the same environment variables and Auth redirect URL, apply migrations separately, and verify that the intended use complies with Vercel Hobby terms. Supabase and Vercel free tiers have usage limits. Neither service alone establishes GDPR compliance.

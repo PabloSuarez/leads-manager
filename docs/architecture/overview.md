@@ -13,7 +13,7 @@ The browser and Next.js server access the Supabase project using the public publ
 
 ## Organizations and membership
 
-The CRM is organization-scoped. A user has memberships that associate an authenticated user with an organization and assign a CRM role. Initially, a user can select one membership as the active organization.
+The CRM is organization-scoped. A user has memberships that associate an authenticated user with an organization and assign a CRM role. Initially, the oldest membership is selected automatically; an organization switcher is not implemented.
 
 Organizations and memberships are provisioned manually through the Supabase SQL editor or SQL migration files. There is no public registration or self-service organization creation flow.
 

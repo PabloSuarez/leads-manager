@@ -9,7 +9,7 @@ const person = {
   status: "lead", assigned_user_id: "",
 };
 
-test("validates and normalizes contacts without duplicating their identity", () => {
+test("validates and normalizes lead and client contact fields", () => {
   const lead = contactSchema.parse(person);
   const client = contactSchema.parse({ ...person, status: "client" });
   assert.deepEqual(lead.tags, ["nuevo", "consulta"]);
